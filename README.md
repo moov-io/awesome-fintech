@@ -64,6 +64,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [PCI DSS for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/pci-dss-for-fintech.md) – Guide to PCI DSS compliance for fintech companies handling payment data.
 
 ## Financial Data & APIs
+- [bank-statement-spec](https://github.com/lerenhuan-hash/bank-statement-format-spec) – MIT-licensed zero-dependency Python ([PyPI](https://pypi.org/project/bank-statement-spec/)) and Node.js ESM ([npm](https://www.npmjs.com/package/bank-statement-spec)) CLI/library for validating and converting bank statement exports (QuickBooks `.QBO`/OFX, SWIFT MT940, DATEV EXTF, Xero CSV, French FEC, Japanese Yayoi) with exact integer-cent balance continuity checks ([validator](https://stmtverify.com/tools/accounting-file-validator)).
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
 - [FundsXML](https://www.fundsxml.org/) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([schema](https://github.com/fundsxml/schema)).
 - [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js ESM accounting and financial close validation toolkit with 20 deterministic controllers (trial-balance footing, accrual cutoffs, AR/AP aging, payroll-to-GL reconciliation, cash-flow runway) and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
