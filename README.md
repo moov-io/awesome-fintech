@@ -20,6 +20,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Payments & Integrations
 - [Active Merchant](https://github.com/activemerchant/active_merchant) – Payment abstraction library extracted from Shopify, with a consistent Ruby API across many gateways.
+- [card-test-numbers](https://github.com/snoop2015m/card-test-numbers) – Official payment gateway test card numbers (Stripe, Adyen, Checkout.com, Braintree, PayPal) grouped by outcome, with Luhn and card brand helpers.
 - [Gringotts](https://github.com/aviabird/gringotts) – Unified API for integrating dozens of payment gateways in Elixir/Phoenix applications.
 - [Hyperswitch](https://github.com/juspay/hyperswitch) – Open source, composable payments orchestration platform supporting 100+ processors with intelligent routing and PCI compliance options.
 - [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) – Stateless unified payment processing library with multi-language SDKs for integrating multiple processors.
