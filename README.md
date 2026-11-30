@@ -98,6 +98,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Learning Resources
 - [Fintech Engineering Handbook](https://w.pitula.me/fintech-engineering-handbook/) – Handbook of engineering patterns for building software that handles money and financial systems.
+- [Fraud, Risk & AML Interview Question Bank](https://github.com/EdmundZhang/aml-risk-interview-bank) – Open dataset of 909 interview questions reported by candidates for fraud, risk and AML roles, classified by seniority tier and domain, with model answers and the six patterns in the corpus. MIT / CC BY 4.0.
 
 ## Related Awesome Lists
 - [Awesome Banking Tech](https://github.com/gtonic/awesome-banking-tech) – Curated list of bank engineering blogs, core systems, standards, and technology resources used in financial institutions.
