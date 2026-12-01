@@ -20,6 +20,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Payments & Integrations
 - [Active Merchant](https://github.com/activemerchant/active_merchant) – Payment abstraction library extracted from Shopify, with a consistent Ruby API across many gateways.
+- [Basisline CEDP Check](https://github.com/vinzify/basisline-cedp-check) – Zero-dependency MIT pre-flight validator (Python CLI & NetSuite SuiteScript 2.1) for April 2026 Visa CEDP and Mastercard Level 3 commercial card payloads, including Luhn zero-PAN checks, tax-exempt XOR, cent-exact parity, and Authorize.net 30-line rollup ([browser validator](https://basisline.dev/checker.html)).
 - [Gringotts](https://github.com/aviabird/gringotts) – Unified API for integrating dozens of payment gateways in Elixir/Phoenix applications.
 - [Hyperswitch](https://github.com/juspay/hyperswitch) – Open source, composable payments orchestration platform supporting 100+ processors with intelligent routing and PCI compliance options.
 - [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) – Stateless unified payment processing library with multi-language SDKs for integrating multiple processors.
