@@ -49,6 +49,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [Open Bank Project](https://github.com/OpenBankProject/OBP-API) – Open source REST API platform for banks supporting Open Banking, PSD2, XS2A, and Open Finance.
 - [Prowide Core](https://github.com/prowide/prowide-core) – Java model and parsers for SWIFT MT (FIN) messages used in correspondent banking.
 - [Prowide ISO 20022](https://github.com/prowide/prowide-iso20022) – Java parser and business model for ISO 20022 MX messages (pacs, camt, pain, and related sets).
+- [qbo-ofx-validator](https://github.com/hanzili/qbo-ofx-validator) – Zero-dependency MIT CLI for offline validation of QuickBooks (`.qbo` / OFX SGML) and Xero bank statement CSV files.
 - [schwifty](https://github.com/mdomke/schwifty) – Python library for parsing and validating IBANs and BICs with country-specific bank registry data.
 - [Sequence](https://github.com/hoophq/sequence) – Immutable, scalable ledger service for recording financial transactions with strong auditability.
 - [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) – Financial transactions database designed for mission-critical safety and high throughput.
