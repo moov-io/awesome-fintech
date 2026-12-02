@@ -65,6 +65,8 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
 - [FundsXML](https://www.fundsxml.org/) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([schema](https://github.com/fundsxml/schema)).
 - [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js ESM accounting and financial close validation toolkit with 20 deterministic controllers (trial-balance footing, accrual cutoffs, AR/AP aging, payroll-to-GL reconciliation, cash-flow runway) and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
+- [SEC EDGAR Filings 10-K and 8-K MCP](https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp) – Open-source Model Context Protocol server for live U.S. SEC EDGAR filings (10-K, 10-Q, 8-K), Form 4 insider trades, and XBRL financial facts with a free keyless hosted endpoint.
+- [World Bank Macro Indicators MCP](https://github.com/theluckystrike/world-bank-macro-indicators-mcp) – Open-source Model Context Protocol server querying live World Bank v2 macroeconomic, finance, and ESG indicators (GDP, CPI inflation, unemployment, government debt, CO2) across 200+ economies with a free keyless hosted endpoint.
 
 ## Money, Currency & Formatting
 - [accounting](https://github.com/leekchan/accounting) – Go utilities for formatting monetary amounts and currencies in a locale-friendly way.
