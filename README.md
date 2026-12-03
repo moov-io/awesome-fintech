@@ -55,6 +55,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [Wire](https://github.com/moov-io/wire) – Parser and writer for FedWire funds service files used for high-value US dollar transfers.
 
 ## Compliance & Sanctions
+- [Intelliacore MCP](https://github.com/HamzaQai/intelliacore-mcp-afip) – MIT-licensed Model Context Protocol server and client for pre-payment IBAN/bank-directory, EU VIES/GLEIF LEI, PDF invoice forensics, crypto wallet, and domain lookalike fraud checks.
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) – Open database and tools for sanctions lists, politically exposed persons (PEP), and persons of interest used in KYC/AML.
 - [OfacMatch](https://github.com/krunalsolanki/ofac-match) – OFAC SDN name screening that explains why each name matched; browser CSV tool, self-hosted REST API, Python and .NET clients.
 - [python-stdnum](https://github.com/arthurdejong/python-stdnum) – Python library to parse, validate, and format standard numbers including IBAN, VAT IDs, and national identifiers.
