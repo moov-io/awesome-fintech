@@ -67,6 +67,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
 - [FundsXML](https://www.fundsxml.org/) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([schema](https://github.com/fundsxml/schema)).
 - [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js ESM accounting and financial close validation toolkit with 20 deterministic controllers (trial-balance footing, accrual cutoffs, AR/AP aging, payroll-to-GL reconciliation, cash-flow runway) and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
+- [TradeMathLab Risk Calc](https://github.com/elikovnikolay4-ops/trademathlab-risk-calc) – MIT-licensed, zero-dependency JavaScript risk calculation toolkit with 5 deterministic modules (drawdown lot sizing, 5,000-run Mulberry32 Monte Carlo pass probability, crypto perpetual liquidation & fee drag, risk-reward compounding, and net prop payout retention) ([live calculators](https://trademathlab.com/calculators/)).
 
 ## Money, Currency & Formatting
 - [accounting](https://github.com/leekchan/accounting) – Go utilities for formatting monetary amounts and currencies in a locale-friendly way.
