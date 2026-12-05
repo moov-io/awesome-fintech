@@ -73,6 +73,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [accounting.js](https://github.com/openexchangerates/accounting.js) – Lightweight JavaScript library for number, money, and currency parsing/formatting (localizable, zero deps).
 - [currency.js](https://github.com/scurker/currency.js) – Lightweight JavaScript library for precise currency value handling and arithmetic.
 - [Dinero.js](https://github.com/dinerojs/dinero.js) – Immutable, chainable library for creating, calculating, and formatting monetary values (avoids floating point issues).
+- [FXpeek](https://fxpeek.com/en/api) – Source-linked historical reference exchange rates with CSV, JSON and an MCP server.
 - [go-money](https://github.com/Rhymond/go-money) – Go implementation of Fowler's Money pattern for integer-based monetary amounts.
 - [Joda Money](https://github.com/JodaOrg/joda-money) – Java library for representing, comparing, and calculating monetary amounts with a given currency.
 - [Money](https://github.com/RubyMoney/money) – Ruby library for monetary values, formatting, and currency conversion without floating-point errors.
