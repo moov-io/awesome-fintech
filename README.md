@@ -62,6 +62,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [Watchman](https://github.com/moov-io/watchman) – Search across US trade sanctions lists (OFAC, etc.) for compliance screening.
 - [SOC 2 for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/soc2-for-fintech.md) – Step-by-step guide to SOC 2 compliance for fintech companies.
 - [PCI DSS for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/pci-dss-for-fintech.md) – Guide to PCI DSS compliance for fintech companies handling payment data.
+- [dora-roi-seal-lite](https://github.com/pjrpjr/dora-roi-seal-lite) - Zero-dependency pure Python stdlib EU DORA `(EU) 2022/2554` & ITS `(EU) 2024/2956` Register of Information validator with ISO 17442 Mod-97-10 LEI checksum math, Article 30 CIF contractual clause checks, and bilateral Ed25519 sealing.
 
 ## Financial Data & APIs
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
