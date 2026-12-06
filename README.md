@@ -62,6 +62,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [Watchman](https://github.com/moov-io/watchman) – Search across US trade sanctions lists (OFAC, etc.) for compliance screening.
 - [SOC 2 for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/soc2-for-fintech.md) – Step-by-step guide to SOC 2 compliance for fintech companies.
 - [PCI DSS for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/pci-dss-for-fintech.md) – Guide to PCI DSS compliance for fintech companies handling payment data.
+- [NDPA 2023 & GAID 2025 for Nigerian Fintechs](https://github.com/NijTeck/ndpa-gaid-2025-checklist) - Open-source Schedule 2 Compliance Audit Return JSON dataset, 72-hour WAT breach clock CLI, and read-only [MCP server](https://github.com/NijTeck/estreat-ndpa-mcp) for Nigerian banks, MFBs, PSPs, and fintechs (maintained by [Estreat](https://estreat.ng/industries/fintech-banking-ndpa/)).
 
 ## Financial Data & APIs
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
