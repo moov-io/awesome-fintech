@@ -84,6 +84,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Billing & Subscriptions
 - [Closure](https://github.com/disjointinc/closure) – Open source metering, entitlements, credit wallets, and versioned plans, with atomic real-time balance checks before each usage event.
+- [FacturLint](https://facturlint.com) – Stateless e-invoicing validator, PDF/A-3b repair engine, REST API, and MCP server for Factur-X, ZUGFeRD 2.5, XRechnung 3.0.2, and EN 16931.
 - [Kill Bill](https://github.com/killbill/killbill) – Open source subscription management and billing platform with usage metering, invoicing, and real-time analytics.
 - [Lago](https://github.com/getlago/lago) – Open source metering, usage-based billing, and subscription management API with pricing, analytics, and payment orchestration.
 - [OpenMeter](https://github.com/openmeterio/openmeter) – Real-time usage metering and aggregation for usage-based billing of APIs and infrastructure.
