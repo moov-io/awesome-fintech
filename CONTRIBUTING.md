@@ -47,6 +47,3 @@ Rules:
 - Use an en dash (`–`) between the link and the description, as the current entries do.
 - Stay in the categories that already exist in the README.
 
-## License
-
-This list is released under [CC0 1.0](LICENSE).
