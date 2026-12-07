@@ -64,7 +64,6 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 ## Financial Data & APIs
 
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
-- [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js toolkit for financial close validation, with deterministic controllers and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
 
 ## Money, Currency & Formatting
 
