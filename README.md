@@ -68,7 +68,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 ## Money, Currency & Formatting
 
 - [accounting](https://github.com/leekchan/accounting) – Go utilities for formatting monetary amounts and currencies in a locale-friendly way.
-- [accounting.js](https://github.com/openexchangerates/accounting.js) – Lightweight JavaScript library for number, money, and currency parsing/formatting (localizable, zero deps).
+- [accounting.js](https://github.com/openexchangerates/accounting.js) (stable) – Lightweight JavaScript library for number, money, and currency parsing/formatting (localizable, zero deps).
 - [currency.js](https://github.com/scurker/currency.js) – Lightweight JavaScript library for precise currency value handling and arithmetic.
 - [Dinero.js](https://github.com/dinerojs/dinero.js) – Immutable, chainable library for creating, calculating, and formatting monetary values (avoids floating point issues).
 - [go-money](https://github.com/Rhymond/go-money) – Go implementation of Fowler's Money pattern for integer-based monetary amounts.
@@ -89,11 +89,11 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Payment UI Components
 
-- [Card](https://github.com/jessepollak/card) – Minimal, beautiful credit card form component that works in a single line of code.
+- [Card](https://github.com/jessepollak/card) (stable) – Minimal, beautiful credit card form component that works in a single line of code.
 - [card-validator](https://github.com/braintree/card-validator) – Validate card numbers, expiration dates, and CVV as users type (from Braintree).
-- [Payment](https://github.com/jessepollak/payment) – jQuery-free library for building, validating, and formatting credit card forms.
-- [payment-webfont](https://github.com/orlandotm/payment-webfont) – SVG webfont of payment system and ecommerce icons for web applications.
-- [PaymentFont](https://github.com/AlexanderPoellmann/PaymentFont) – Webfont containing icons for popular payment methods and card networks.
+- [Payment](https://github.com/jessepollak/payment) (stable) – jQuery-free library for building, validating, and formatting credit card forms.
+- [payment-webfont](https://github.com/orlandotm/payment-webfont) (stable) – SVG webfont of payment system and ecommerce icons for web applications.
+- [PaymentFont](https://github.com/AlexanderPoellmann/PaymentFont) (stable) – Webfont containing icons for popular payment methods and card networks.
 
 ## Learning Resources
 
@@ -109,7 +109,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ---
 
-Contributions welcome. Submit PRs for actively maintained, high-traction open source projects that provide clear value to fintech developers building real financial infrastructure. Projects should have meaningful commit history beyond initial creation and demonstrate usage outside the original authors. Keep entries alphabetized within each section, use one short sentence (10–30 words), and stay in existing categories. Trading, technical indicators, candlestick charts, quarterly reports, and market-analysis tools will be declined.
+Contributions welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the inclusion bar, the `(stable)` marker, and the rules for guides. Submit pull requests for open source projects that meet those rules and provide clear value to fintech developers who build real financial infrastructure. Keep entries alphabetized within each section, use one short sentence (10–30 words), and stay in existing categories. Trading, technical indicators, candlestick charts, quarterly reports, and market-analysis tools will be declined.
 
 ## License
 
