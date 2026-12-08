@@ -48,7 +48,6 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [iso20022.js](https://github.com/svapnil/iso20022.js) – TypeScript library to create ACH, SEPA, FedNow, SWIFT, and RTP payment initiations and process bank statements.
 - [JReactive-8583](https://github.com/kpavlov/jreactive-8583) – Netty-based Java ISO 8583 client and server for connecting to card and POS networks.
 - [Metro 2](https://github.com/moov-io/metro2) – Parser and generator for Metro 2 consumer credit reporting files used by credit bureaus.
-- [Mock Jutsu](https://github.com/altansayan/mock-jutsu-api) – Zero-dependency library generating checksum-valid financial test data: IBAN (MOD-97), card numbers (Luhn), BIC/SWIFT, TCKN, ISIN, and more. CLI, Python SDK, Java library, REST API, and JMeter plugin.
 - [Open Bank Project](https://github.com/OpenBankProject/OBP-API) – Open source REST API platform for banks supporting Open Banking, PSD2, XS2A, and Open Finance.
 - [Prowide Core](https://github.com/prowide/prowide-core) – Java model and parsers for SWIFT MT (FIN) messages used in correspondent banking.
 - [Prowide ISO 20022](https://github.com/prowide/prowide-iso20022) – Java parser and business model for ISO 20022 MX messages (pacs, camt, pain, and related sets).
@@ -58,19 +57,13 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Compliance & Sanctions
 
-- [OfacMatch](https://github.com/krunalsolanki/ofac-match) – OFAC SDN name screening that explains why each name matched; browser CSV tool, self-hosted REST API, Python and .NET clients.
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) – Open database and tools for sanctions lists, politically exposed persons (PEP), and persons of interest used in KYC/AML.
-- [PCI DSS for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/pci-dss-for-fintech.md) – Guide to PCI DSS compliance for fintech companies handling payment data.
 - [python-stdnum](https://github.com/arthurdejong/python-stdnum) – Python library to parse, validate, and format standard numbers including IBAN, VAT IDs, and national identifiers.
-- [SOC 2 for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/soc2-for-fintech.md) – Step-by-step guide to SOC 2 compliance for fintech companies that handle payments and financial data.
-- [US Restricted Parties](https://github.com/Mattbusel/us-restricted-parties) – Daily Senzing JSON Lines of US lists that are not in the CSL: DoD 1260H, UFLPA, FCC Covered List, and Section 889.
 - [Watchman](https://github.com/moov-io/watchman) – Search across US trade sanctions lists (OFAC, etc.) for compliance screening.
 
 ## Financial Data & APIs
 
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
-- [FundsXML](https://github.com/fundsxml/schema) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([site](https://www.fundsxml.org/)).
-- [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js toolkit for financial close validation, with deterministic controllers and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
 
 ## Money, Currency & Formatting
 
@@ -90,7 +83,6 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Billing & Subscriptions
 
-- [Closure](https://github.com/disjointinc/closure) – Open source metering, entitlements, credit wallets, and versioned plans, with atomic real-time balance checks before each usage event.
 - [Kill Bill](https://github.com/killbill/killbill) – Open source subscription management and billing platform with usage metering, invoicing, and real-time analytics.
 - [Lago](https://github.com/getlago/lago) – Open source metering, usage-based billing, and subscription management API with pricing, analytics, and payment orchestration.
 - [OpenMeter](https://github.com/openmeterio/openmeter) – Real-time usage metering and aggregation for usage-based billing of APIs and infrastructure.
