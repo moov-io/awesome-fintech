@@ -22,6 +22,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 ## Payments & Integrations
 
 - [Active Merchant](https://github.com/activemerchant/active_merchant) – Payment abstraction library extracted from Shopify, with a consistent Ruby API across many gateways.
+- [DUKPT](https://github.com/moov-io/dukpt) – Go library for ANSI X9.24 DUKPT key management, intended mainly for validation and debugging of PIN and card keys.
 - [Gringotts](https://github.com/aviabird/gringotts) – Unified API for integrating dozens of payment gateways in Elixir/Phoenix applications.
 - [Hyperswitch](https://github.com/juspay/hyperswitch) – Open source, composable payments orchestration platform supporting 100+ processors with intelligent routing and PCI compliance options.
 - [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) – Stateless unified payment processing library with multi-language SDKs for integrating multiple processors.
@@ -30,13 +31,18 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [Omnipay](https://github.com/thephpleague/omnipay) – Framework-agnostic PHP library for integrating many payment gateways behind a single, consistent API.
 - [PayPal Checkout Components](https://github.com/paypal/paypal-checkout-components) – Official JavaScript integration components for PayPal Buttons and Checkout experiences.
 - [Payum](https://github.com/Payum/Payum) – PHP payment processing library covering cards, offsite purchasing, subscriptions, and payouts.
+- [PIN Block](https://github.com/moov-io/pinblock) – Go library for PIN block formats used to encapsulate PINs in ISO 8583 field 52.
+- [TR-31](https://github.com/moov-io/tr31) – Go library for the TR-31 (ANSI X9.143) key block standard used for secure cryptographic key exchange.
 
 ## Banking Infrastructure
 
 - [ACH](https://github.com/moov-io/ach) – Reader, writer, and validator for NACHA Automated Clearing House (ACH) files used for US electronic payments.
+- [ACH Gateway](https://github.com/moov-io/achgateway) – Distributed Go service that creates, transforms, and uploads ACH files in a fault-tolerant payment gateway.
 - [Apache Fineract](https://github.com/apache/fineract) – Apache project providing core banking functionality used by financial institutions serving the underbanked.
+- [BAI2](https://github.com/moov-io/bai2) – Reader, writer, and validator for BAI2 and X9.121 BTR3 cash-management balance reporting files.
 - [Blnk](https://github.com/blnkfinance/blnk) – Open source ledger and financial core for wallets, billing, and money-movement products.
 - [Fed](https://github.com/moov-io/fed) – Fuzzy lookup library for FedACH and FedWire ABA routing numbers and bank names.
+- [FedNow 20022](https://github.com/moov-io/fednow20022) – Go library for ISO 20022 FedNow messages used for instant payments in the United States.
 - [Fedwire 20022](https://github.com/moov-io/fedwire20022) – Go library for ISO 20022 Fedwire Funds messages used for high-value US dollar transfers.
 - [Formance Ledger](https://github.com/formancehq/ledger) – Programmable open source ledger with atomic multi-posting transactions and a built-in DSL (Numscript).
 - [iban4j](https://github.com/arturmkrtchyan/iban4j) – Java library for IBAN and BIC validation, parsing, and generation.
@@ -51,6 +57,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [Open Bank Project](https://github.com/OpenBankProject/OBP-API) – Open source REST API platform for banks supporting Open Banking, PSD2, XS2A, and Open Finance.
 - [Prowide Core](https://github.com/prowide/prowide-core) – Java model and parsers for SWIFT MT (FIN) messages used in correspondent banking.
 - [Prowide ISO 20022](https://github.com/prowide/prowide-iso20022) – Java parser and business model for ISO 20022 MX messages (pacs, camt, pain, and related sets).
+- [RTP 20022](https://github.com/moov-io/rtp20022) – Go library for ISO 20022 Real-Time Payments messages used on The Clearing House RTP network.
 - [schwifty](https://github.com/mdomke/schwifty) – Python library for parsing and validating IBANs and BICs with country-specific bank registry data.
 - [Sequence](https://github.com/hoophq/sequence) – Immutable, scalable ledger service for recording financial transactions with strong auditability.
 - [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) – Financial transactions database designed for mission-critical safety and high throughput.
@@ -72,6 +79,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [currency.js](https://github.com/scurker/currency.js) – Lightweight JavaScript library for precise currency value handling and arithmetic.
 - [Dinero.js](https://github.com/dinerojs/dinero.js) – Immutable, chainable library for creating, calculating, and formatting monetary values (avoids floating point issues).
 - [go-money](https://github.com/Rhymond/go-money) – Go implementation of Fowler's Money pattern for integer-based monetary amounts.
+- [ISO 4217](https://github.com/moov-io/iso4217) – Go package that provides ISO 4217 currency constants and validation for alphabetic and numeric codes.
 - [Joda Money](https://github.com/JodaOrg/joda-money) – Java library for representing, comparing, and calculating monetary amounts with a given currency.
 - [moneyphp/money](https://github.com/moneyphp/money) – PHP implementation of Fowler's Money pattern for precise monetary values and currency.
 - [RubyMoney](https://github.com/RubyMoney/money) – Ruby library for monetary values, formatting, and currency conversion without floating-point errors.
