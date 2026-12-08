@@ -119,3 +119,6 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 Contributions welcome. Submit PRs for actively maintained, high-traction open source projects that provide clear value to fintech developers building real financial infrastructure. Projects should have meaningful commit history beyond initial creation and demonstrate usage outside the original authors. Keep entries alphabetized within each section, use one short sentence (10–30 words), and stay in existing categories. Trading, technical indicators, candlestick charts, quarterly reports, and market-analysis tools will be declined.
 
+## License
+
+This list is released under [CC0 1.0](LICENSE). When you contribute, you agree that your contribution is released under CC0 1.0.
