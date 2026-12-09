@@ -21,6 +21,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Payments & Integrations
 
+- [OLEG x402 Tools](https://github.com/foredstudio/oleg-x402-tools) - Live HTTP 402 (x402) Base Mainnet USDC pay-per-call API & remote MCP server (`https://x402.fored.id`) with 196 micropayment routes and 387 agent tools.
 - [Active Merchant](https://github.com/activemerchant/active_merchant) – Payment abstraction library extracted from Shopify, with a consistent Ruby API across many gateways.
 - [Gringotts](https://github.com/aviabird/gringotts) – Unified API for integrating dozens of payment gateways in Elixir/Phoenix applications.
 - [Hyperswitch](https://github.com/juspay/hyperswitch) – Open source, composable payments orchestration platform supporting 100+ processors with intelligent routing and PCI compliance options.
