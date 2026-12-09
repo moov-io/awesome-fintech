@@ -35,6 +35,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 - [ACH](https://github.com/moov-io/ach) – Reader, writer, and validator for NACHA Automated Clearing House (ACH) files used for US electronic payments.
 - [Apache Fineract](https://github.com/apache/fineract) – Apache project providing core banking functionality used by financial institutions serving the underbanked.
+- [Bank8](https://github.com/Bank8-dev) - open-source autonomous, quantum-safe, ultra-low-latency core banking platform.
 - [Blnk](https://github.com/blnkfinance/blnk) – Open source ledger and financial core for wallets, billing, and money-movement products.
 - [Fed](https://github.com/moov-io/fed) – Fuzzy lookup library for FedACH and FedWire ABA routing numbers and bank names.
 - [Fedwire 20022](https://github.com/moov-io/fedwire20022) – Go library for ISO 20022 Fedwire Funds messages used for high-value US dollar transfers.
@@ -90,6 +91,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Billing & Subscriptions
 
+- [Bill8](https://github.com/commerce8) - open-source autonomous, quantum-safe, ultra-low-latency billing & payments platform
 - [Closure](https://github.com/disjointinc/closure) – Open source metering, entitlements, credit wallets, and versioned plans, with atomic real-time balance checks before each usage event.
 - [Kill Bill](https://github.com/killbill/killbill) – Open source subscription management and billing platform with usage metering, invoicing, and real-time analytics.
 - [Lago](https://github.com/getlago/lago) – Open source metering, usage-based billing, and subscription management API with pricing, analytics, and payment orchestration.
