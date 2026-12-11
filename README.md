@@ -71,6 +71,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
 - [FundsXML](https://github.com/fundsxml/schema) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([site](https://www.fundsxml.org/)).
 - [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js toolkit for financial close validation, with deterministic controllers and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
+- [boxline-ibkr](https://github.com/vuto-ai/boxline-ibkr) - Non-custodial Interactive Brokers SPX/ESTX50 box-spread pricing engine, local read-only TWS/IB Gateway WhatIf CLI, live NY Fed SOFR & ECB ESTR JSON API, and Official MCP Server (`com.useboxline/boxline`, [useboxline.com](https://useboxline.com)).
 
 ## Money, Currency & Formatting
 
