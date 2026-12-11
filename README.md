@@ -58,6 +58,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Compliance & Sanctions
 
+- [dora-register-schemas](https://github.com/9fyb9sk2db-dotcom/dora-register-schemas) – EU DORA ITS 2024/2956 JSON schemas and CSV templates for financial entity ICT third-party contracts and vendor risk registers ([tools](https://doraworkbench.com)).
 - [OfacMatch](https://github.com/krunalsolanki/ofac-match) – OFAC SDN name screening that explains why each name matched; browser CSV tool, self-hosted REST API, Python and .NET clients.
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) – Open database and tools for sanctions lists, politically exposed persons (PEP), and persons of interest used in KYC/AML.
 - [PCI DSS for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/pci-dss-for-fintech.md) – Guide to PCI DSS compliance for fintech companies handling payment data.
