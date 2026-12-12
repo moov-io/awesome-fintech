@@ -59,6 +59,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 ## Compliance & Sanctions
 
 - [OfacMatch](https://github.com/krunalsolanki/ofac-match) – OFAC SDN name screening that explains why each name matched; browser CSV tool, self-hosted REST API, Python and .NET clients.
+- [Australian Xero, MYOB & Cin7 AI Invoice & GST Benchmark](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/) - Open CC-BY-4.0 synthetic 24-fixture Australian tax-invoice & PO validation test suite (ATO Modulus-89 ABN checksums, GST Act s 29-70 thresholds, GSTR 2000/17 rounding, mixed GST/GST-free lines) with a browser-side deterministic validator.
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) – Open database and tools for sanctions lists, politically exposed persons (PEP), and persons of interest used in KYC/AML.
 - [PCI DSS for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/pci-dss-for-fintech.md) – Guide to PCI DSS compliance for fintech companies handling payment data.
 - [python-stdnum](https://github.com/arthurdejong/python-stdnum) – Python library to parse, validate, and format standard numbers including IBAN, VAT IDs, and national identifiers.
