@@ -58,6 +58,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Compliance & Sanctions
 
+- [Czechia MiCA CASP Register & TCO Dataset](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026) – Open CC BY 4.0 CSV dataset of 202 active EU MiCA Crypto-Asset Service Providers serving Czechia (ČNB + ESMA) and reproducible 5-year Bitcoin TCO model ([CryptoCzechia Research](https://cryptoczechia.com/cs/vyzkum/registr-mica/)).
 - [OfacMatch](https://github.com/krunalsolanki/ofac-match) – OFAC SDN name screening that explains why each name matched; browser CSV tool, self-hosted REST API, Python and .NET clients.
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) – Open database and tools for sanctions lists, politically exposed persons (PEP), and persons of interest used in KYC/AML.
 - [PCI DSS for Fintech](https://github.com/TrazTech-Inc/fintech-compliance-guides/blob/master/pci-dss-for-fintech.md) – Guide to PCI DSS compliance for fintech companies handling payment data.
