@@ -70,6 +70,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
 - [FundsXML](https://github.com/fundsxml/schema) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([site](https://www.fundsxml.org/)).
+- [Hydromancer](https://hydromancer.xyz/data-streaming) – Dedicated Hyperliquid market data API with sub-millisecond WebSocket streams, L2/L4 order books, liquidations, and free historical S3 Parquet archives.
 - [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js toolkit for financial close validation, with deterministic controllers and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
 
 ## Money, Currency & Formatting
