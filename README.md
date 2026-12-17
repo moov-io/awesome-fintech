@@ -71,6 +71,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
 - [FundsXML](https://github.com/fundsxml/schema) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([site](https://www.fundsxml.org/)).
 - [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js toolkit for financial close validation, with deterministic controllers and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
+- [FranchisorMap](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset) - Open CC BY 4.0 dataset and no-auth Remote MCP server covering 1,989 US franchise FDDs, 35,217 SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain disclosures ([site](https://franchisormap.com/)).
 
 ## Money, Currency & Formatting
 
