@@ -30,6 +30,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [Omnipay](https://github.com/thephpleague/omnipay) – Framework-agnostic PHP library for integrating many payment gateways behind a single, consistent API.
 - [PayPal Checkout Components](https://github.com/paypal/paypal-checkout-components) – Official JavaScript integration components for PayPal Buttons and Checkout experiences.
 - [Payum](https://github.com/Payum/Payum) – PHP payment processing library covering cards, offsite purchasing, subscriptions, and payouts.
+- [ISO8583Studio](https://github.com/hpkaushik121/Iso8583studio) - Open-source ISO 8583 host, HSM and POS simulators with EMV and PIN-block tools.
 
 ## Banking Infrastructure
 
