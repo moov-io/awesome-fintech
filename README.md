@@ -67,6 +67,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Financial Data & APIs
 
+- [AI K-Stock Data (aikstockdata)](https://github.com/na77tech-creator/aikstockdata) – MIT-licensed public JSON/CSV pipeline and 12-tool read-access Model Context Protocol server for 2,773 South Korean listed stocks (KOSPI, KOSDAQ, KONEX), publishing FSC settled closing prices and DART regulatory filings with no API key ([docs](https://aikstockdata.com/en/api)). Non-commercial use with attribution; commercial redistribution is not permitted.
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
 - [FundsXML](https://github.com/fundsxml/schema) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([site](https://www.fundsxml.org/)).
 - [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js toolkit for financial close validation, with deterministic controllers and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
