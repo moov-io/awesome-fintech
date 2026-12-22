@@ -25,6 +25,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [Gringotts](https://github.com/aviabird/gringotts) – Unified API for integrating dozens of payment gateways in Elixir/Phoenix applications.
 - [Hyperswitch](https://github.com/juspay/hyperswitch) – Open source, composable payments orchestration platform supporting 100+ processors with intelligent routing and PCI compliance options.
 - [Hyperswitch Prism](https://github.com/juspay/hyperswitch-prism) – Stateless unified payment processing library with multi-language SDKs for integrating multiple processors.
+- [ISO8583Studio](https://github.com/hpkaushik121/Iso8583studio) - Open-source ISO 8583 host, HSM and POS simulators with EMV and PIN-block tools.
 - [jPOS](https://github.com/jpos/jPOS) – Java payments platform for ISO 8583, ISO 20022, and EMV, used in production gateways and switches since 1998.
 - [Mojaloop](https://github.com/mojaloop/mojaloop) – Open source software for interoperable real-time payment platforms, used to build national switches and financial-inclusion rails.
 - [Omnipay](https://github.com/thephpleague/omnipay) – Framework-agnostic PHP library for integrating many payment gateways behind a single, consistent API.
