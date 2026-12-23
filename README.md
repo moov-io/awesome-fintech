@@ -68,7 +68,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Financial Data & APIs
 
-- [Firecrawl](https://github.com/firecrawl/firecrawl) – Open-source AGPL-3.0 web search, scraping, and document parsing engine for financial and compliance pipelines, paired with [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance) and [public records](https://alexandria.firecrawl.dev/categories/public-records) data providers (TypeScript/Go/Rust).
+- [Firecrawl](https://github.com/firecrawl/firecrawl) – Open-source AGPL-3.0 web search, scraping, and document parsing engine for financial and compliance pipelines, alongside Cloud-hosted [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance) and [public records](https://alexandria.firecrawl.dev/categories/public-records) data providers (TypeScript/Go/Rust).
 - [FRED API](https://github.com/mortada/fredapi) – Python client for Federal Reserve Economic Data (FRED) and ALFRED macroeconomic series.
 - [FundsXML](https://github.com/fundsxml/schema) – Open, royalty-free XML standard for fund data exchange and regulatory reporting across the European fund industry ([site](https://www.fundsxml.org/)).
 - [Level Open Finance](https://github.com/levelcfo/open-finance-skills) – MIT-licensed Node.js toolkit for financial close validation, with deterministic controllers and a read-only Model Context Protocol server ([docs](https://levelcfo.com/finance-systems/)).
