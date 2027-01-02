@@ -105,6 +105,7 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 
 ## Learning Resources
 
+- [AgentWallets](https://agentwallets.si/research/) – Open bilingual reference matrix, downloadable CSV datasets, and interactive protocol selector covering agentic payment protocols (x402, AP2, MPP, ACP, UCP, Visa TAP) and wallet custody controls.
 - [Fintech Engineering Handbook](https://w.pitula.me/fintech-engineering-handbook/) – Handbook of engineering patterns for building software that handles money and financial systems.
 
 ## Related Awesome Lists
