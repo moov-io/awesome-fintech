@@ -58,6 +58,8 @@ Projects must demonstrate meaningful adoption (stars, forks, contributors, or in
 - [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) – Financial transactions database designed for mission-critical safety and high throughput.
 
 ## Compliance & Sanctions
+- [uk-ifa-ai-benchmark-2027](https://github.com/stevencalvertuk-del/uk-ifa-ai-benchmark-2027) - MIT open-source UK IFA advice-tech pricing transparency dataset (33 suppliers) and executable DUAA 2025 Articles 22A-22D DPIA verifier.
+- [uk-pension-iht-2027](https://github.com/stevencalvertuk-del/uk-pension-iht-2027) - MIT zero-dependency UK statutory pension Inheritance Tax (April 2027) and £2m RNRB taper calculation engine.
 
 - [OfacMatch](https://github.com/krunalsolanki/ofac-match) – OFAC SDN name screening that explains why each name matched; browser CSV tool, self-hosted REST API, Python and .NET clients.
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) – Open database and tools for sanctions lists, politically exposed persons (PEP), and persons of interest used in KYC/AML.
